@@ -2,6 +2,18 @@
   "project_id": "universe",
   "releases": [
     {
+      "version": "dev-latest",
+      "tag": "universe.dev-latest",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/universe.dev-latest/universe-dev-latest.db",
+      "checksum_sha256": "67150800f1ca8baf295505b19f7224d765b5e62da0d6685cb4d202d970171622",
+      "size_bytes": 23322624,
+      "is_prerelease": true,
+      "published_at": "2026-11-30T13:05:31Z",
+      "universe_version": "dev-latest",
+      "source_sha": "624615a1aedf56ffeb8dec2712e1985c66820514",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "3.4.10",
       "tag": "universe.3.4.10",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/universe.3.4.10/universe-3.4.10.db",
@@ -143,18 +155,6 @@
       "published_at": "2026-10-08T12:13:08Z",
       "universe_version": "3.3.0",
       "source_sha": "0dfdd8e0501a6d1a741b535c6e3fd1ebb8632511",
-      "esgvoc_min_version": "7.0.0"
-    },
-    {
-      "version": "dev-latest",
-      "tag": "universe.dev-latest",
-      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/universe.dev-latest/universe-dev-latest.db",
-      "checksum_sha256": "acd3ce30674a37024c66fe6881e7a1539cf5d497f3305c66edd75f227a799f9a",
-      "size_bytes": 22880256,
-      "is_prerelease": true,
-      "published_at": "2026-10-08T11:49:09Z",
-      "universe_version": "dev-latest",
-      "source_sha": "c3cc8e3829def19c2dd3376990a5bb1faf77b65d",
       "esgvoc_min_version": "7.0.0"
     },
     {
