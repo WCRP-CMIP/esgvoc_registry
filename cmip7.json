@@ -2,6 +2,18 @@
   "project_id": "cmip7",
   "releases": [
     {
+      "version": "dev-latest",
+      "tag": "cmip7.dev-latest",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip7.dev-latest/cmip7-dev-latest.db",
+      "checksum_sha256": "3d48a1198704156047966bf24fe4557ab277c54d851bfef680eddc98c962fcdc",
+      "size_bytes": 19288064,
+      "is_prerelease": true,
+      "published_at": "2026-11-30T13:41:11Z",
+      "universe_version": "3.4.11",
+      "source_sha": "83860466d96218dc9b7db5a4db55e086f59b0102",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "2.5.9",
       "tag": "cmip7.2.5.9",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip7.2.5.9/cmip7-2.5.9.db",
@@ -119,18 +131,6 @@
       "published_at": "2026-10-08T12:26:29Z",
       "universe_version": "3.3.0",
       "source_sha": "f6ae988c21277863b28643c2132c11696229a0c8",
-      "esgvoc_min_version": "7.0.0"
-    },
-    {
-      "version": "dev-latest",
-      "tag": "cmip7.dev-latest",
-      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip7.dev-latest/cmip7-dev-latest.db",
-      "checksum_sha256": "0466dc2c4bba4a4a07bf2314f71b8d7e96206c40fb369a4120a555781bd214d3",
-      "size_bytes": 17625088,
-      "is_prerelease": true,
-      "published_at": "2026-10-08T11:50:58Z",
-      "universe_version": "3.2.7",
-      "source_sha": "b38537083f07c27e7251c65cb4a37a39cdf3f5dd",
       "esgvoc_min_version": "7.0.0"
     },
     {
