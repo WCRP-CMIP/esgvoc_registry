@@ -2,6 +2,18 @@
   "project_id": "cordex-cmip6",
   "releases": [
     {
+      "version": "4.1.0",
+      "tag": "cordex-cmip6.4.1.0",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cordex-cmip6.4.1.0/cordex-cmip6-4.1.0.db",
+      "checksum_sha256": "e752cd056f0f93a3774c4c5474f95457d229a32341b9e628de490cc03b5d6f4e",
+      "size_bytes": 7008256,
+      "is_prerelease": false,
+      "published_at": "2026-12-04T10:12:49Z",
+      "universe_version": "3.4.12",
+      "source_sha": "bc1125ceb5bb42771af0ca2ca5ce1d78492602c6",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "4.0.1",
       "tag": "cordex-cmip6.4.0.1",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cordex-cmip6.4.0.1/cordex-cmip6-4.0.1.db",
