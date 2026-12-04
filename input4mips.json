@@ -2,6 +2,18 @@
   "project_id": "input4mips",
   "releases": [
     {
+      "version": "1.1.3",
+      "tag": "input4mips.1.1.3",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/input4mips.1.1.3/input4mips-1.1.3.db",
+      "checksum_sha256": "c4693c8282103bbaf24a69f24d2771dd932970df7ca078471da1c44a42e43ffe",
+      "size_bytes": 1167360,
+      "is_prerelease": false,
+      "published_at": "2026-12-04T10:22:48Z",
+      "universe_version": "3.4.12",
+      "source_sha": "71cc71c2d9831d28946321556ac31e08bf2498d9",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "1.1.2",
       "tag": "input4mips.1.1.2",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/input4mips.1.1.2/input4mips-1.1.2.db",
