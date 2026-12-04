@@ -2,6 +2,18 @@
   "project_id": "cmip6plus",
   "releases": [
     {
+      "version": "2.3.3",
+      "tag": "cmip6plus.2.3.3",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip6plus.2.3.3/cmip6plus-2.3.3.db",
+      "checksum_sha256": "507906fc719eacaec851d86b81a773e676fed02b991c63782a407d848fe078b3",
+      "size_bytes": 2445312,
+      "is_prerelease": false,
+      "published_at": "2026-12-04T10:17:13Z",
+      "universe_version": "3.4.12",
+      "source_sha": "6b7e3d07ab07d1f34f2c0cd1f65dd7550fbb6b0e",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "2.3.2",
       "tag": "cmip6plus.2.3.2",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip6plus.2.3.2/cmip6plus-2.3.2.db",
