@@ -2,6 +2,18 @@
   "project_id": "universe",
   "releases": [
     {
+      "version": "3.4.12",
+      "tag": "universe.3.4.12",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/universe.3.4.12/universe-3.4.12.db",
+      "checksum_sha256": "0053d54255d5aa4594be66e3c55bbfa74d00027d43bd34f6de55a4ba07b85ab7",
+      "size_bytes": 23441408,
+      "is_prerelease": false,
+      "published_at": "2026-12-04T09:44:29Z",
+      "universe_version": "3.4.12",
+      "source_sha": "84a042b26a1f3245179b4d9b917f6c2c907c0643",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "3.4.11",
       "tag": "universe.3.4.11",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/universe.3.4.11/universe-3.4.11.db",
