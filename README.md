@@ -19,6 +19,7 @@ input4mips.json
 obs4ref.json
 cordex-cmip5.json
 cordex-cmip6.json
+cordex-cmip7-aft.json
 emd.json
 ```
 
@@ -187,6 +188,7 @@ esgvoc admin build \
 | `obs4ref` | WCRP-CMIP/obs4MIPs_CVs | Obs4MIPs reference vocabularies |
 | `cordex-cmip5` | WCRP-CMIP/CORDEX_CVs | CORDEX-CMIP5 controlled vocabularies |
 | `cordex-cmip6` | WCRP-CMIP/CORDEX-CMIP6_CVs | CORDEX-CMIP6 controlled vocabularies |
+| `cordex-cmip7-aft` | [WCRP-CORDEX/cordex-cmip7-aft-cv](https://github.com/WCRP-CORDEX/cordex-cmip7-aft-cv) | CORDEX-CMIP7 Assessment Fast Track controlled vocabularies |
 | `emd` | — | EMD (Essential Model Documentation controlled vocabularies) |
 
 ---
