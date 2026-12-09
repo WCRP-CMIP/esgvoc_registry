@@ -5,13 +5,13 @@
       "version": "dev-latest",
       "tag": "cordex-cmip7-aft.dev-latest",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cordex-cmip7-aft.dev-latest/cordex-cmip7-aft-dev-latest.db",
-      "checksum_sha256": "e08c8078edd93fc190252e54a0408c2adb9985ba1b6bab0afb841660d258b934",
-      "size_bytes": 6782976,
+      "checksum_sha256": "dd7c4fa8dc888277e092cadfd4b2ca50bf13808b27c9285f5828cecafab79901",
+      "size_bytes": 6967296,
       "is_prerelease": true,
-      "published_at": "2026-12-07T13:26:27Z",
-      "universe_version": "3.4.12",
-      "source_sha": "2525748f310d0db63b1da0882d729d57f8594ccf",
-      "esgvoc_min_version": "7.1.0"
+      "published_at": "2026-12-09T08:43:33Z",
+      "universe_version": "3.4.13",
+      "source_sha": "2a486117c269aef86aac0406bfa535537eac219b",
+      "esgvoc_min_version": "7.4.0"
     }
   ]
 }
