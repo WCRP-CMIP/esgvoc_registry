@@ -44,6 +44,7 @@ jobs:
           - { project_id: input4mips, project_repo: PCMDI/input4MIPs_CVs, project_ref: esgvoc }
           - { project_id: obs4ref, project_repo: Climate-REF/Obs4REF_CVs, project_ref: main }
           - { project_id: cordex-cmip6, project_repo: WCRP-CORDEX/cordex-cmip6-cv, project_ref: esgvoc }
+          - { project_id: cordex-cmip7-aft, project_repo: WCRP-CORDEX/cordex-cmip7-aft-cv, project_ref: esgvoc }
 
     steps:
       - name: Skip other projects
