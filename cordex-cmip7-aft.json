@@ -2,6 +2,18 @@
   "project_id": "cordex-cmip7-aft",
   "releases": [
     {
+      "version": "0.1.0",
+      "tag": "cordex-cmip7-aft.0.1.0",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cordex-cmip7-aft.0.1.0/cordex-cmip7-aft-0.1.0.db",
+      "checksum_sha256": "f20bb9d8762e9da808735b7abe22fdfef6fe9c03110c4a433ee7105cdd7acc5b",
+      "size_bytes": 6967296,
+      "is_prerelease": false,
+      "published_at": "2026-12-09T09:11:08Z",
+      "universe_version": "3.4.13",
+      "source_sha": "04e105440dac8281f00c4fa99d53534291cabc4c",
+      "esgvoc_min_version": "7.4.0"
+    },
+    {
       "version": "dev-latest",
       "tag": "cordex-cmip7-aft.dev-latest",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cordex-cmip7-aft.dev-latest/cordex-cmip7-aft-dev-latest.db",
