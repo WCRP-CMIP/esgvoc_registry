@@ -2,6 +2,18 @@
   "project_id": "cmip7",
   "releases": [
     {
+      "version": "2.5.13",
+      "tag": "cmip7.2.5.13",
+      "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip7.2.5.13/cmip7-2.5.13.db",
+      "checksum_sha256": "83f8ed7b430b36aef7c9747766faba1eec34ffa085e3b00237351cb071dca81e",
+      "size_bytes": 19333120,
+      "is_prerelease": false,
+      "published_at": "2026-12-30T08:34:47Z",
+      "universe_version": "3.4.16",
+      "source_sha": "0a9c63aa1ae251228fcb1ff6f2953cc6b1d87ac2",
+      "esgvoc_min_version": "7.1.0"
+    },
+    {
       "version": "2.5.12",
       "tag": "cmip7.2.5.12",
       "url": "https://github.com/WCRP-CMIP/esgvoc_registry/releases/download/cmip7.2.5.12/cmip7-2.5.12.db",
